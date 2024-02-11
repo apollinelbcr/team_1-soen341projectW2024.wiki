@@ -1,5 +1,5 @@
 ## Handling Bug Reports
-- Create a new issue with a detailed bug description.
+- Fill out bug reports template.
 - Present the bug in the scrum meeting.
 
 ## Bug Strategies
