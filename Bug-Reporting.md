@@ -2,7 +2,7 @@
 - Fill out bug reports template.
 - Present the bug in the scrum meeting.
 
-## Bug Strategies
+## Bug Strategies (labels)
 **Strategy #1: `Fix it now`**
 - For critical bugs affecting user experience or app functionality.
 - Prioritize in the current sprint and assign immediately for resolution.
