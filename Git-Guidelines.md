@@ -19,14 +19,14 @@
 Branch from `dev` to access features in development but not yet in `master`.
 1. Switch to `dev` and update:
 ```
-git checkout dev
+git checkout -b dev
 git pull
 ```
 2. Create and switch to your new branch based off of `dev`:
 
 ```
 git branch BRANCH-TYPE-#/Name-of-Branch
-git checkout BRANCH-TYPE-#
+git checkout -b BRANCH-TYPE-#
 ```
 Example: TASK-1/Beaudelaire-PR
 
