@@ -23,4 +23,11 @@ Here's a detailed table of the steps that will be taken in this sprint:
 | #4      | CRUD Operations on Reservations      | 5            | 2024-02-18| Design reservation management interface for administrators.             | Low   | Medium    | Mohamed        |
 |         |                                       |              |           | Implement functionality for viewing, updating, and canceling reservations. |          |        |             |
 
- 
+
+**Important**
+
+Specifically for Sprint 2, the assigned story points are based on an estimation process conducted within the last team meeting. We conducted a vote to collectively gauge the effort required for each user story and associated tasks. However, it's crucial to note that these estimations are initial assessments and may not perfectly align with the actual effort required.
+
+As we progress through this sprint and gain a better understanding of the pace and effort of each team member, we anticipate that our future estimations will become more accurate. By tracking our progress and reflecting on our performance in Sprint 2, we'll be able to refine our estimation process for subsequent sprints. 
+
+We believe that this iterative approach allows us to continuously improve our planning and delivery process, ultimately leading to more accurate estimations and better project management overall.
