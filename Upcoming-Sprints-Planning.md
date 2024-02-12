@@ -24,7 +24,7 @@ Here's a detailed table of the steps that will be taken in this sprint:
 |         |                                       |              |           | Implement functionality for viewing, updating, and canceling reservations. |          |        |             |
 
 
-**Important**
+### **Important**
 
 Specifically for Sprint 2, the assigned story points are based on an estimation process conducted within the last team meeting. We conducted a vote to collectively gauge the effort required for each user story and associated tasks. However, it's crucial to note that these estimations are initial assessments and may not perfectly align with the actual effort required.
 
