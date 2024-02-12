@@ -16,11 +16,11 @@ Here's a detailed table of the steps that will be taken in this sprint:
 |         |                                       |              |           | Implement backend logic for retrieving vehicle information.               |          |        |             |
 |         |                                       |              |           | Integrate filtering options for refining search results.                 |          |        |             |
 |         |                                       |              |           | Display detailed vehicle information.                                    |          |        |             |
-| #6      | CRUD Operations on Users             | 5            | 2024-03-09| Design user management interface for administrators.                    | Low   | Medium    | Apolline        |
+| #4,6      | CRUD Operations on Users             | 5            | 2024-03-09| Design user management interface for administrators.                    | Low   | Medium    | Apolline        |
 |         |                                       |              |           | Implement functionality for creating, reading, updating, and deleting users. |          |        |             |
 | #5      | CRUD Operations on Vehicles          | 5            | 2024-03-09| Design vehicle management interface for administrators.                 | Low   | Medium    | Kaoutar        |
 |         |                                       |              |           | Implement functionality for adding, editing, and removing vehicles.       |          |        |             |
-| #4      | CRUD Operations on Reservations      | 5            | 2024-03-09| Design reservation management interface for administrators.             | Low   | Medium    | Mohamed        |
+| #7      | CRUD Operations on Reservations      | 5            | 2024-03-09| Design reservation management interface for administrators.             | Low   | Medium    | Mohamed        |
 |         |                                       |              |           | Implement functionality for viewing, updating, and canceling reservations. |          |        |             |
 
 
