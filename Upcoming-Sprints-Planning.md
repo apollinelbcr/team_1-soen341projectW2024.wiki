@@ -20,7 +20,7 @@ Here's a detailed table of the steps that will be taken in this sprint:
 |         |                                       |              |           | Implement functionality for creating, reading, updating, and deleting users. |          |        |             |
 | #5      | CRUD Operations on Vehicles          | 5            | 2024-02-18| Design vehicle management interface for administrators.                 | Low   | Medium    | Kaoutar        |
 |         |                                       |              |           | Implement functionality for adding, editing, and removing vehicles.       |          |        |             |
-| #4      | CRUD Operations on Reservations      | 5            | 2024-02-18| Design reservation management interface for administrators.             | Low   | Medium    | Mohammed        |
+| #4      | CRUD Operations on Reservations      | 5            | 2024-02-18| Design reservation management interface for administrators.             | Low   | Medium    | Mohamed        |
 |         |                                       |              |           | Implement functionality for viewing, updating, and canceling reservations. |          |        |             |
 
  
