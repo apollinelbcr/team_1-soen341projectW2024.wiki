@@ -10,3 +10,7 @@ The database structure is respecting the 4 normalization forms, which are:
 * **Second Normal Form (2NF):** builds upon 1NF and ensures that no partial dependency exists in a table. To achieve 2NF, a table must be in 1NF and all non-prime attributes (attributes not part of any candidate key) should be fully functionally dependent on the entire primary key.
 * **Third Normal Form (3NF):** builds upon 2NF and ensures that no transitive dependency exists in a table. To achieve 3NF, a table must be in 2NF and all non-prime attributes should be functionally dependent only on the primary key and not on other non-prime attributes.
 * **Boyce-Codd Normal Form (BCNF):** stronger version of 3NF and is achieved when every determinant in a table is a candidate key. It eliminates all anomalies related to functional dependencies by ensuring that every non-trivial functional dependency in the table is a dependency on a superkey.
+
+## Records of the vehicles in database
+[Here before merging the changes to main](https://github.com/apollinelbcr/team_1-soen341projectW2024/blob/kaoutar98-patch-2-1/Sprint_2/vehicles.csv)
+After merging the changes, the csv file can be found under: Sprint 2 > vehicles.csv
