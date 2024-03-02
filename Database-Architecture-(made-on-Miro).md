@@ -12,5 +12,5 @@ The database structure is respecting the 4 normalization forms, which are:
 * **Boyce-Codd Normal Form (BCNF):** stronger version of 3NF and is achieved when every determinant in a table is a candidate key. It eliminates all anomalies related to functional dependencies by ensuring that every non-trivial functional dependency in the table is a dependency on a superkey.
 
 ## Records of the vehicles in database
-[Here before merging the changes to main](https://github.com/apollinelbcr/team_1-soen341projectW2024/blob/kaoutar98-patch-2-1/Sprint_2/vehicles.csv)
-After merging the changes, the csv file can be found under: Sprint 2 > vehicles.csv
+* [Here](https://github.com/apollinelbcr/team_1-soen341projectW2024/blob/kaoutar98-patch-2-1/Sprint_2/vehicles.csv) before merging the changes to main
+* After merging the changes, the csv file can be found under: Sprint 2 > vehicles.csv
