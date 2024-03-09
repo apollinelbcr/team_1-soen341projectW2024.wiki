@@ -6,8 +6,13 @@ Welcome to Rentify's wiki! Please have a look at our sidebar!
 
 ### Branches 
 US-1 : Beaudelaire
+
 US-2 :
+
 US-3 : 
+
 US-4 : Kaoutar
+
 US-5 :
+
 US-6 : Apolline
