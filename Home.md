@@ -7,13 +7,13 @@ Welcome to Rentify's wiki! Please have a look at our sidebar!
 ### Branches 
 US-1 : Beaudelaire
 
-US-2 :
+US-2 : Zineb
 
 US-3 : Asma
 
 US-4 : Kaoutar
 
-US-5 :
+US-5 : Mohamed
 
 US-6 : Apolline
 
