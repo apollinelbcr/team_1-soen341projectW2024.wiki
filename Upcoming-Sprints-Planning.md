@@ -31,3 +31,9 @@ Specifically for Sprint 2, the assigned story points are based on an estimation 
 As we progress through this sprint and gain a better understanding of the pace and effort of each team member, we anticipate that our future estimations will become more accurate. By tracking our progress and reflecting on our performance in Sprint 2, we'll be able to refine our estimation process for subsequent sprints. 
 
 We believe that this iterative approach allows us to continuously improve our planning and delivery process, ultimately leading to more accurate estimations and better project management overall.
+
+
+## Sprint 3 - Planning
+
+In Sprint 3, our focus is on enhancing the user experience and streamlining the operational processes within the vehicle rental application. The sprint comprises three key features: "Find a Branch," "Check-in Process," and "Check-out Process."
+
