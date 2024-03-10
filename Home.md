@@ -13,8 +13,6 @@ US-3 : Asma
 
 US-4 : Kaoutar
 
-US-5 : Mohamed
-
 US-6 : Apolline
 
 US-7 : Mohamed
