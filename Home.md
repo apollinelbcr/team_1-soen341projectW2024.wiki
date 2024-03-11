@@ -5,13 +5,13 @@ Welcome to Rentify's wiki! Please have a look at our sidebar!
 ### [Team Log-Sheet](https://docs.google.com/spreadsheets/d/1Vd7O3kVAYIMX5BxDZ78gmGyN0hrpE6zX7vUh-ttX7lE/edit?usp=sharing)
 
 ### Branches 
-US-1 : Beaudelaire
+US-1 : Beaudelaire 
 
 US-2 : Zineb
 
-US-3 : Asma
+US-3 : Asma 
 
-US-4 : Kaoutar
+US-4 : Kaoutar @kaoutar98
 
 US-6 : Apolline
 
