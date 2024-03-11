@@ -45,7 +45,8 @@ In Sprint 3, our focus is on enhancing the user experience and streamlining the 
 |         |                                       |              |           | Integrate a location API or a similar feature to display branch locations.                |          |        |             |
 |         |                                       |              |           | Design and implement UI for displaying branch details.               |          |        |             |
 | #38      | Check-in Process      | 12            | 2024-03-16| Design database schema to store vehicle check-in information.                 | High   | Medium    | Apolline and Mohamed        |
-|         |                                       |              |           | Develop a check-in form for users to input vehicle condition details.         |          |        |             |       |           |            | 
+|         |                                       |              |           | Develop a check-in form for users to input vehicle condition details. 
+|         |                                       |              |           | aaaaaaaaaaa
 | #39      | Check-out Process             | 15            | 2024-03-18| Design UI for browsing vehicles.                                        | High     | High | Asma and Zineb        |
 |         |                                       |              |           | Design database schema to store check-out information and calculate total payment (days + extras + taxes + deposit).               |          |        |             |
 |         |                                       |              |           | Implement backend logic to process check-out, calculate payment, and update vehicle availability.                |          |        |             |
