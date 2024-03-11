@@ -39,19 +39,14 @@ In Sprint 3, our focus is on enhancing the user experience and streamlining the 
 
 
 
-
-
-#1 | Find a Branch (Vehicle Rent App) | High | High | 10 | 2024-03-15 | Beaudelaire and Kaoutar
-  | Task 1: Implement search functionality based on user's current location. |   |   |   |   |  
-  | Task 2: Integrate a location API or a similar feature to display branch locations. |   |   |   |   |  
-  | Task 3: Design and implement UI for displaying branch details. |   |   |   |   |  
-#2 | Check-in Process (Vehicle Rent App) | Very High | Very High | 12 | 2024-03-16 | Apolline and Mohamed
-  | Task 1: Design database schema to store vehicle check-in information. |   |   |   |   |  
-  | Task 2: Develop a check-in form for users to input vehicle condition details. |   |   |   |   |  
-  | Task 3: Implement backend logic to process and store check-in information. |   |   |   |   |  
-  | Task 4: Integrate electronic signature/id/reference feature for users to acknowledge check-in. |   |   |   |   |  
-#3 | Check-out Process (Vehicle Rent App) | Very High | Very High | 15 | 2024-03-18 | Asma and Zineb
-  | Task 1: Design database schema to store check-out information and calculate total payment (days + extras + taxes + deposit). |   |   |   |   |  
-  | Task 2: Develop a check-out form for users to confirm return details and make payment. |   |   |   |   |  
-  | Task 3: Implement backend logic to process check-out, calculate payment, and update vehicle availability. |   |   |   |   |  
-  | Task 4: Integrate payment gateway or similar feature to process the checkout. |   |   |   |  
+| Issue # | User Story/Task Title                 | Story Points | Due Date  | Associated Tasks/Task Description                                       | Priority | Risk   | Responsible |
+|---------|---------------------------------------|--------------|-----------|--------------------------------------------------------------------------|----------|--------|-------------|
+| US#7      | Find a Branch (Vehicle Rent App)                   | 10            | 2024-03-15| Implement search functionality based on user's current location                           |High     |High | Beaudelaire and Kaoutar        |
+|         |                                       |              |           | Integrate a location API or a similar feature to display branch locations.                |          |        |             |
+|         |                                       |              |           | Design and implement UI for displaying branch details.               |          |        |             |
+| US#8      | View/Modify/Cancel a Reservation      | 3            | 2024-03-08| Design reservation management interface for customers.                 | High   | Medium    | Asma        |
+|         |                                       |              |           | Implement functionality to view, modify, and cancel reservations.         |          |        |             |
+| US#9      | Browse Vehicles for Rent             | 5            | 2024-03-09| Design UI for browsing vehicles.                                        | High     | High | Beaudelaire        |
+|         |                                       |              |           | Implement backend logic for retrieving vehicle information.               |          |        |             |
+|         |                                       |              |           | Integrate filtering options for refining search results.                 |          |        |             |
+|         |                                       |              |           | Display detailed vehicle information.                                    |          |        |             |
