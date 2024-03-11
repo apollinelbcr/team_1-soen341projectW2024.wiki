@@ -41,12 +41,13 @@ In Sprint 3, our focus is on enhancing the user experience and streamlining the 
 
 | Issue # | User Story/Task Title                 | Story Points | Due Date  | Associated Tasks/Task Description                                       | Priority | Risk   | Responsible |
 |---------|---------------------------------------|--------------|-----------|--------------------------------------------------------------------------|----------|--------|-------------|
-| US#7      | Find a Branch (Vehicle Rent App)                   | 10            | 2024-03-15| Implement search functionality based on user's current location                           |High     |High | Beaudelaire and Kaoutar        |
+| US#7      | Find a Branch                   | 10            | 2024-03-15| Implement search functionality based on user's current location                           |High     |High | Beaudelaire and Kaoutar        |
 |         |                                       |              |           | Integrate a location API or a similar feature to display branch locations.                |          |        |             |
 |         |                                       |              |           | Design and implement UI for displaying branch details.               |          |        |             |
-| US#8      | View/Modify/Cancel a Reservation      | 3            | 2024-03-08| Design reservation management interface for customers.                 | High   | Medium    | Asma        |
-|         |                                       |              |           | Implement functionality to view, modify, and cancel reservations.         |          |        |             |
-| US#9      | Browse Vehicles for Rent             | 5            | 2024-03-09| Design UI for browsing vehicles.                                        | High     | High | Beaudelaire        |
-|         |                                       |              |           | Implement backend logic for retrieving vehicle information.               |          |        |             |
-|         |                                       |              |           | Integrate filtering options for refining search results.                 |          |        |             |
-|         |                                       |              |           | Display detailed vehicle information.                                    |          |        |             |
+| US#8      | Check-in Process      | 12            | 2024-03-16| Design database schema to store vehicle check-in information.                 | High   | Medium    | Apolline and Mohamed        |
+|         |                                       |              |           | Develop a check-in form for users to input vehicle condition details.         |          |        |             |
+| US#9      | Check-out Process             | 15            | 2024-03-18| Design UI for browsing vehicles.                                        | High     | High | Beaudelaire        |
+|         |                                       |              |           | Design database schema to store check-out information and calculate total payment (days + extras + taxes + deposit).               |          |        |             |
+|         |                                       |              |           | Implement backend logic to process check-out, calculate payment, and update vehicle availability.                |          |        |             |
+|         |                                       |              |           | Integrate payment gateway or similar feature to process the checkout.                                   |          |        |             |
+
