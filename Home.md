@@ -4,15 +4,15 @@ Welcome to Rentify's wiki! Please have a look at our sidebar!
 
 ### [Team Log-Sheet](https://docs.google.com/spreadsheets/d/1Vd7O3kVAYIMX5BxDZ78gmGyN0hrpE6zX7vUh-ttX7lE/edit?usp=sharing)
 
-### Branches 
-US-1 : Beaudelaire 
+### Users 
+`@Tsounguinzo` : Beaudelaire Tsoungui Nzodoumkouo
 
-US-2 : Zineb
+`@zinebbamouh` : Zineb Bamouh
 
-US-3 : Asma 
+`@asmaaimade` : Asma Aimade
 
-US-4 : Kaoutar `@kaoutar98`
+`@kaoutar98` : Kaoutar El Azzab
 
-US-6 : Apolline
+`@apollinelbcr` : Apolline Leboucher
 
-US-7 : Mohamed
+`@MomoG221` : Mohamed Gueye
