@@ -7,7 +7,7 @@ Here's a detailed table of the steps that will be taken in this sprint:
 
 | Issue # | User Story/Task Title                 | Story Points | Due Date  | Associated Tasks/Task Description                                       | Priority | Risk   | Responsible |
 |---------|---------------------------------------|--------------|-----------|--------------------------------------------------------------------------|----------|--------|-------------|
-| #2      | Start a Reservation                   | 12            | 2024-03-05| Develop UI for inputting reservation details.                           | Very High     | Very High | Zineb        |
+| - [ ] #2      | Start a Reservation                   | 12            | 2024-03-05| Develop UI for inputting reservation details.                           | Very High     | Very High | Zineb        |
 |         |                                       |              |           | Implement backend logic for fetching available vehicles.                |          |        |             |
 |         |                                       |              |           | Integrate processing logic for reservation confirmation.               |          |        |             |
 | #3      | View/Modify/Cancel a Reservation      | 3            | 2024-03-08| Design reservation management interface for customers.                 | High   | Medium    | Asma        |
