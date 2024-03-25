@@ -7,7 +7,7 @@ Here's a detailed table of the steps that will be taken in this sprint:
 
 | Issue # | User Story/Task Title                 | Story Points | Due Date  | Associated Tasks/Task Description                                       | Priority | Risk   | Responsible |
 |---------|---------------------------------------|--------------|-----------|--------------------------------------------------------------------------|----------|--------|-------------|
-| - [ ] #2      | Start a Reservation                   | 12            | 2024-03-05| Develop UI for inputting reservation details.                           | Very High     | Very High | Zineb        |
+| #2      | Start a Reservation                   | 12            | 2024-03-05| Develop UI for inputting reservation details.                           | Very High     | Very High | Zineb        |
 |         |                                       |              |           | Implement backend logic for fetching available vehicles.                |          |        |             |
 |         |                                       |              |           | Integrate processing logic for reservation confirmation.               |          |        |             |
 | #3      | View/Modify/Cancel a Reservation      | 3            | 2024-03-08| Design reservation management interface for customers.                 | High   | Medium    | Asma        |
@@ -38,7 +38,6 @@ We believe that this iterative approach allows us to continuously improve our pl
 In Sprint 3, our focus is on enhancing the user experience and streamlining the operational processes within the vehicle rental application. The sprint comprises three key features: "Find a Branch," "Check-in Process," and "Check-out Process."
 
 
-
 | Issue # | User Story/Task Title                 | Story Points | Due Date  | Associated Tasks/Task Description                                       | Priority | Risk   | Responsible |
 |---------|---------------------------------------|--------------|-----------|--------------------------------------------------------------------------|----------|--------|-------------|
 | #37      | Find a Branch                   | 10            | 2024-03-15| Implement search functionality based on user's current location                           |High     |High | Beaudelaire and Kaoutar        |
@@ -55,4 +54,15 @@ In Sprint 3, our focus is on enhancing the user experience and streamlining the 
 
 
 ## Sprint 4 - Planning
+
+
+| Issue # | User Story/Task Title                 | Story Points | Due Date  | Associated Tasks/Task Description                                       | Priority | Risk   | Responsible |
+|---------|---------------------------------------|--------------|-----------|--------------------------------------------------------------------------|----------|--------|-------------|
+| #86      | Reviews & Ratings                   | 8            | 2024-04-01| Design UI for submitting reviews and ratings.                           |Low     |Medium | Beaudelaire and Kaoutar        |
+|         |                                       |              |           | Implement backend functionality to store and retrieve reviews and ratings.                |          |        |             |
+|         |                                       |              |           | Integrate reviews and ratings display on vehicle listings.               |         |                                       |              |           | Integrate electronic signature/id/reference feature for users to acknowledge check-in.                                |          |        |             |
+
+| #87      | Check-in Process      | 12            | 2024-04-09| Implement backend logic for retrieving and comparing vehicle data.               | High   | Medium    | Apolline and Mohamed        |
+|         |                                       |              |           | Develop comparison matrix for displaying key vehicle information.condition details. 
+|         |                                       |              |           | Include interactive features such as filtering and sorting options.
 
