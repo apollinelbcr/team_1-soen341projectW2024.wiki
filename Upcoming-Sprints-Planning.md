@@ -62,6 +62,6 @@ In Sprint 3, our focus is on enhancing the user experience and streamlining the 
 |         |                                      |              |           | Implement backend functionality to store and retrieve reviews and ratings.                |          |       | Kaoutar          |
 |         |                                       |          |           | Integrate reviews and ratings display on vehicle listings. |   |     | Apolline |               
 | #87      | Check-in Process      | 12            | 2024-04-09| Implement backend logic for retrieving and comparing vehicle data.               | High   | Medium    |Kaoutar        |
-|         |                                       |Asma              |           | Develop comparison matrix for displaying key vehicle information.condition details. 
-| Asma        |                                       |Mohamed              |           | Include interactive features such as filtering and sorting options.
+|         |                                       |Asma              |           | Develop comparison matrix for displaying key vehicle information.condition details. | Asma
+|        |                                       |             |           | Include interactive features such as filtering and sorting options. | | | Mohamed|
 
