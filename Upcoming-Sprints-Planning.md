@@ -53,3 +53,6 @@ In Sprint 3, our focus is on enhancing the user experience and streamlining the 
 |         |                                       |              |           | Implement backend logic to process check-out, calculate payment, and update vehicle availability.                |          |        |             |
 |         |                                       |              |           | Integrate payment gateway or similar feature to process the checkout.                                   |          |        |             |
 
+
+## Sprint 4 - Planning
+
