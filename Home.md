@@ -7,8 +7,6 @@ Welcome to Rentify's wiki! Please have a look at our sidebar!
 ### Users 
 `@Tsounguinzo` : Beaudelaire Tsoungui Nzodoumkouo
 
-`@zinebbamouh` : Zineb Bamouh
-
 `@asmaaimade` : Asma Aimade
 
 `@kaoutar98` : Kaoutar El Azzab
