@@ -1,1 +1,7 @@
-![](WhatsApp Image 2024-04-10 at 6.31.37 PM (1).jpeg)
+![WhatsApp Image 2024-04-10 at 6 31 37 PM (1)](https://github.com/apollinelbcr/team_1-soen341projectW2024/assets/51494218/6852d6e7-7495-4d10-a094-662b2b9e8210)
+![WhatsApp Image 2024-04-10 at 6 31 37 PM (2)](https://github.com/apollinelbcr/team_1-soen341projectW2024/assets/51494218/fdff2f43-4aae-49e3-9beb-04b96fa939bb)
+![WhatsApp Image 2024-04-10 at 6 31 37 PM (3)](https://github.com/apollinelbcr/team_1-soen341projectW2024/assets/51494218/8b5f6d74-7ec2-42a9-a542-4ad6237abdeb)
+![WhatsApp Image 2024-04-10 at 6 31 37 PM (4)](https://github.com/apollinelbcr/team_1-soen341projectW2024/assets/51494218/c36a57b8-980f-4b93-bea8-5ff3a3051135)
+![WhatsApp Image 2024-04-10 at 6 31 37 PM (5)](https://github.com/apollinelbcr/team_1-soen341projectW2024/assets/51494218/c65c8ce2-bca4-41a7-b146-6ed70957be2d)
+![WhatsApp Image 2024-04-10 at 6 31 37 PM (6)](https://github.com/apollinelbcr/team_1-soen341projectW2024/assets/51494218/b18fba78-2250-4ffe-9261-cd3dc9e76531)
+![WhatsApp Image 2024-04-10 at 6 31 37 PM](https://github.com/apollinelbcr/team_1-soen341projectW2024/assets/51494218/e395b0fb-9128-4370-b5e5-ce66e2819837)
