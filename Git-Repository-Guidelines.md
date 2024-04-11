@@ -1,4 +1,3 @@
-# Git Guidelines
 
 ## Table of Contents
 - [Branches](#branches)
